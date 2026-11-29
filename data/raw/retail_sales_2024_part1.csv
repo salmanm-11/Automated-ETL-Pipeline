@@ -1,0 +1,254 @@
+Order_ID,Order Date,Customer_ID,Customer Name,Customer_Segment,Product_ID,Product Name,Category,Sub_Category,Region,City,State,Quantity,Unit_Price,Discount,Shipping_Cost,Payment_Method
+ORD-2024-1001,2024-11-23,CUST-112,Liam Smith,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,South,Atlanta,GA,2,399.99,0.2,7.61,Debit Card
+ORD-2024-1002,2024-01-17,CUST-104,David Kim,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,Central,Chicago,IL,9,42.5,0.05,26.48,Debit Card
+ORD-2024-1003,2024-04-22,CUST-105,Emma Watson,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,Seattle,WA,5,99.99,0.05,11.46,Bank Transfer
+ORD-2024-1004,2024-02-22,CUST-102,Bob Martinez,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,1,549.99,0.15,21.09,Debit Card
+ORD-2024-1005,2024-02-10,CUST-114,Noah Wilson,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,East,Newark,NJ,4,129.99,0.0,6.37,PayPal
+ORD-2024-1006,INVALID_DATE,CUST-114,Noah Wilson,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,West,Seattle,WA,8,449.99,0.1,9.88,Bank Transfer
+ORD-2024-1007,2024-04-17,CUST-112,Liam Smith,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,North,Philadelphia,PA,3,18.99,0.2,26.87,PayPal
+ORD-2024-1008,2024-08-24,CUST-115,Olivia Brown,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,Central,Chicago,IL,6,14.99,0.0,11.87,Credit Card
+ORD-2024-1009,2024-06-10,CUST-102,Bob Martinez,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,East,Pittsburgh,PA,8,129.99,0.15,31.54,Debit Card
+ORD-2024-1010,2024-03-14,CUST-104,David Kim,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,Central,Detroit,MI,10,42.5,0.15,31.93,Debit Card
+ORD-2024-1011,2024-07-04,CUST-103,Catherine Lee,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,2,49.99,0.05,23.82,Debit Card
+ORD-2024-1012,2024-11-01,CUST-107,Grace Hopper,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,Central,Detroit,MI,9,49.99,0.0,25.41,Credit Card
+ORD-2024-1013,15-12-2024,CUST-113,Mia Davis,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Pittsburgh,PA,5,18.99,0.15,9.74,Credit Card
+ORD-2024-1014,INVALID_DATE,CUST-113,Mia Davis,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,North,Philadelphia,PA,5,42.5,0.2,23.27,PayPal
+ORD-2024-1015,07/10/2024,CUST-109,Isabella Garcia,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,Central,Detroit,MI,8,1899.99,0.0,8.36,Bank Transfer
+ORD-2024-1015,07/10/2024,CUST-109,Isabella Garcia,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,Central,Detroit,MI,8,1899.99,0.0,8.36,Bank Transfer
+ORD-2024-1016,2024-06-06,CUST-104,David Kim,Home Office,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,North,Philadelphia,PA,8,449.99,0.0,34.34,PayPal
+ORD-2024-1017,2024-03-06,CUST-109,Isabella Garcia,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,Central,Minneapolis,MN,7,299.99,0.05,32.87,PayPal
+ORD-2024-1018,2024-06-08,CUST-111,Kelly Clark,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,West,San Francisco,CA,8,549.99,0.0,12.44,Credit Card
+ORD-2024-1019,2024-06-22,CUST-109,Isabella Garcia,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Atlanta,GA,2,129.99,0.0,11.87,Credit Card
+ORD-2024-1020,2024-06-18,CUST-104,David Kim,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,West,Los Angeles,CA,9,18.99,0.05,26.7,Debit Card
+ORD-2024-1021,05/04/2024,CUST-113,Mia Davis,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,North,New York,NY,7,399.99,0.1,17.71,Debit Card
+ORD-2024-1022,2024-01-28,CUST-111,Kelly Clark,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,San Francisco,CA,6,1899.99,0.0,12.46,PayPal
+ORD-2024-1023,2024-10-01,CUST-107,Grace Hopper,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Los Angeles,CA,2,299.99,0.15,29.24,Credit Card
+ORD-2024-1024,2024-01-26,CUST-109,Isabella Garcia,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Atlanta,GA,7,449.99,0.15,19.44,Debit Card
+ORD-2024-1025,2024-01-31,CUST-101,Alice Johnson,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Seattle,WA,7,299.99,0.2,24.86,Debit Card
+ORD-2024-1026,2024-03-20,CUST-104,David Kim,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,Central,Chicago,IL,6,129.99,0.0,6.5,Debit Card
+ORD-2024-1027,14-09-2024,CUST-109,Isabella Garcia,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,Central,Chicago,IL,3,1899.99,0.0,22.85,PayPal
+ORD-2024-1028,2024-07-25,CUST-115,Olivia Brown,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,Central,Minneapolis,MN,1,399.99,0.2,7.46,Bank Transfer
+ORD-2024-1029,2024-05-13,CUST-112,Liam Smith,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,East,Baltimore,MD,3,399.99,0.1,18.72,Credit Card
+ORD-2024-1030,2024-01-05,CUST-110,Jack Robinson,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,Central,Chicago,IL,9,449.99,0.1,8.97,Bank Transfer
+ORD-2024-1031,05-02-2024,CUST-106,Frank Miller,Corporate,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,San Francisco,CA,5,99.99,0.2,34.52,Credit Card
+ORD-2024-1032,12/07/2024,CUST-105,Emma Watson,Home Office,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Miami,FL,2,449.99,0.0,27.27,PayPal
+ORD-2024-1033,2024-05-19,CUST-104,David Kim,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,South,Dallas,TX,5,549.99,0.2,19.66,Credit Card
+ORD-2024-1034,2024-02-17,CUST-114,Noah Wilson,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,North,Boston,MA,3,1899.99,0.1,9.85,Debit Card
+ORD-2024-1035,10/09/2024,CUST-109,Isabella Garcia,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,North,Philadelphia,PA,3,449.99,0.2,6.08,Bank Transfer
+ORD-2024-1036,2024-10-25,CUST-107,Grace Hopper,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Baltimore,MD,1,1899.99,0.1,11.3,PayPal
+ORD-2024-1037,2024-12-07,CUST-113,Mia Davis,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Minneapolis,MN,3,219.99,0.05,30.94,PayPal
+ORD-2024-1038,2024-07-30,CUST-112,Liam Smith,Corporate,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,South,Miami,FL,3,219.99,0.0,16.48,Credit Card
+ORD-2024-1039,2024-08-28,CUST-114,Noah Wilson,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Pittsburgh,PA,4,549.99,0.0,24.8,Debit Card
+ORD-2024-1040,2024-06-17,CUST-102,Bob Martinez,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,9,549.99,0.1,33.18,Credit Card
+ORD-2024-1041,2024-05-13,CUST-105,Emma Watson,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,Central,Detroit,MI,6,449.99,0.1,18.09,Credit Card
+ORD-2024-1042,16-07-2024,CUST-104,David Kim,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,Los Angeles,CA,9,1899.99,0.2,25.61,PayPal
+ORD-2024-1042,16-07-2024,CUST-104,David Kim,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,Los Angeles,CA,9,1899.99,0.2,25.61,PayPal
+ORD-2024-1043,2024-07-05,CUST-111,Kelly Clark,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,East,Newark,NJ,2,129.99,0.1,20.21,Debit Card
+ORD-2024-1044,2024-06-16,CUST-105,Emma Watson,Home Office,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,South,Miami,FL,7,99.99,0.05,23.47,Bank Transfer
+ORD-2024-1045,2024-07-26,CUST-101,,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,South,Miami,FL,10,299.99,0.2,24.64,Debit Card
+ORD-2024-1046,2024-08-14,CUST-104,David Kim,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Dallas,TX,2,49.99,0.1,20.46,Bank Transfer
+ORD-2024-1047,02/17/2024,CUST-113,Mia Davis,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Pittsburgh,PA,4,18.99,0.05,5.73,PayPal
+ORD-2024-1048,2024-08-31,CUST-113,Mia Davis,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,West,San Francisco,CA,10,49.99,0.05,26.55,Debit Card
+ORD-2024-1049,2024-09-10,CUST-103,Catherine Lee,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,North,New York,NY,7,14.99,0.05,10.28,Debit Card
+ORD-2024-1050,2024-01-26,CUST-115,Olivia Brown,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Miami,FL,9,49.99,0.2,22.86,Debit Card
+ORD-2024-1051,11/09/2024,CUST-115,Olivia Brown,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Detroit,MI,3,219.99,0.15,18.5,PayPal
+ORD-2024-1052,2024-11-22,CUST-113,Mia Davis,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Miami,FL,8,49.99,0.0,26.41,PayPal
+ORD-2024-1053,2024-05-19,CUST-115,Olivia Brown,Home Office,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Atlanta,GA,4,449.99,0.15,25.82,PayPal
+ORD-2024-1054,2024-02-02,CUST-106,Frank Miller,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,West,Los Angeles,CA,4,49.99,0.15,16.68,Credit Card
+ORD-2024-1055,2024-10-21,CUST-101,Alice Johnson,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Seattle,WA,9,299.99,0.2,,PayPal
+ORD-2024-1056,2024-09-06,CUST-107,Grace Hopper,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,Seattle,WA,7,1899.99,0.05,30.22,PayPal
+ORD-2024-1057,2024-11-14,CUST-115,Olivia Brown,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,Central,Minneapolis,MN,1,129.99,0.0,24.28,PayPal
+ORD-2024-1058,2024-08-24,CUST-105,Emma Watson,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,South,Miami,FL,6,549.99,0.1,27.84,Debit Card
+ORD-2024-1059,05/22/2024,CUST-114,Noah Wilson,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,North,Boston,MA,1,299.99,0.2,6.56,Bank Transfer
+ORD-2024-1060,2024-04-24,CUST-113,Mia Davis,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,North,New York,NY,4,1899.99,0.0,23.64,PayPal
+ORD-2024-1061,2024-03-05,CUST-102,Bob Martinez,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,West,San Francisco,CA,5,399.99,0.1,10.03,Credit Card
+ORD-2024-1062,INVALID_DATE,CUST-102,Bob Martinez,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Newark,NJ,7,1899.99,0.15,33.24,PayPal
+ORD-2024-1063,2024-02-08,CUST-114,Noah Wilson,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,North,Philadelphia,PA,5,399.99,0.2,29.17,Credit Card
+ORD-2024-1064,2024-06-26,CUST-111,Kelly Clark,Corporate,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,Central,Minneapolis,MN,6,449.99,0.0,30.49,Debit Card
+ORD-2024-1065,2024-02-24,CUST-106,Frank Miller,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Miami,FL,3,49.99,0.2,33.96,Bank Transfer
+ORD-2024-1066,11/11/2024,CUST-109,Isabella Garcia,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,West,San Francisco,CA,10,49.99,0.1,14.67,PayPal
+ORD-2024-1067,2024-02-14,CUST-108,Henry Ford,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,Central,Minneapolis,MN,-7,49.99,0.1,5.86,Bank Transfer
+ORD-2024-1068,2024-04-03,CUST-106,Frank Miller,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Newark,NJ,5,549.99,0.2,5.3,PayPal
+ORD-2024-1069,2024-02-13,CUST-107,Grace Hopper,Corporate,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,South,Dallas,TX,8,42.5,0.15,18.45,Credit Card
+ORD-2024-1070,2024-02-17,CUST-107,Grace Hopper,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,East,Newark,NJ,10,399.99,0.1,19.2,Bank Transfer
+ORD-2024-1071,INVALID_DATE,CUST-109,Isabella Garcia,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,West,Seattle,WA,5,549.99,0.1,11.92,PayPal
+ORD-2024-1072,2024-06-10,CUST-109,Isabella Garcia,Home Office,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,South,Atlanta,GA,8,99.99,0.1,26.74,Bank Transfer
+ORD-2024-1073,02/21/2024,CUST-105,Emma Watson,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,South,Miami,FL,1,-10.0,0.2,8.8,Credit Card
+ORD-2024-1074,2024-01-28,CUST-112,Liam Smith,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,West,Los Angeles,CA,1,18.99,0.2,13.53,Debit Card
+ORD-2024-1075,2024-08-13,CUST-101,Alice Johnson,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,7,49.99,0.15,7.22,Credit Card
+ORD-2024-1076,2024-03-18,CUST-110,Jack Robinson,Corporate,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Atlanta,GA,9,449.99,0.15,23.19,PayPal
+ORD-2024-1077,2024-09-24,CUST-115,Olivia Brown,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,Central,Detroit,MI,5,299.99,0.2,23.63,Credit Card
+ORD-2024-1078,2024-04-16,CUST-105,Emma Watson,Home Office,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Atlanta,GA,3,449.99,0.2,7.25,Credit Card
+ORD-2024-1079,2024-07-28,CUST-110,Jack Robinson,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,North,New York,NY,5,299.99,0.1,26.09,Debit Card
+ORD-2024-1080,2024-02-06,CUST-115,Olivia Brown,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Minneapolis,MN,4,18.99,0.15,8.44,PayPal
+ORD-2024-1081,2024-11-27,CUST-105,Emma Watson,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,North,New York,NY,5,449.99,0.2,27.47,Bank Transfer
+ORD-2024-1082,2024-08-12,CUST-112,Liam Smith,Corporate,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,West,Seattle,WA,9,14.99,0.2,19.81,Credit Card
+ORD-2024-1083,2024-11-02,CUST-107,Grace Hopper,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,1,549.99,0.0,11.87,
+ORD-2024-1084,12/10/2024,CUST-110,Jack Robinson,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,San Francisco,CA,8,99.99,0.1,10.44,Debit Card
+ORD-2024-1085,11/21/2024,CUST-102,Bob Martinez,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,West,Seattle,WA,6,549.99,0.0,30.73,Bank Transfer
+ORD-2024-1086,2024-07-29,CUST-105,Emma Watson,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Chicago,IL,8,219.99,0.0,14.44,Bank Transfer
+ORD-2024-1087,INVALID_DATE,CUST-107,Grace Hopper,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,Central,Detroit,MI,7,1899.99,0.0,10.63,Bank Transfer
+ORD-2024-1088,11/14/2024,CUST-111,Kelly Clark,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,South,Miami,FL,9,1899.99,0.05,32.83,Debit Card
+ORD-2024-1089,2024-12-23,CUST-101,Alice Johnson,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Dallas,TX,3,129.99,0.1,21.53,Debit Card
+ORD-2024-1090,2024-02-17,CUST-114,,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,Philadelphia,PA,3,49.99,0.15,32.98,Bank Transfer
+ORD-2024-1091,09/17/2024,CUST-107,Grace Hopper,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Miami,FL,9,49.99,0.05,16.51,PayPal
+ORD-2024-1092,2024-02-05,CUST-113,Mia Davis,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,1,549.99,0.1,26.78,Debit Card
+ORD-2024-1093,2024-03-17,CUST-108,Henry Ford,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Minneapolis,MN,7,549.99,0.15,32.99,PayPal
+ORD-2024-1094,2024-12-23,CUST-107,Grace Hopper,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,North,Boston,MA,8,219.99,0.15,16.58,PayPal
+ORD-2024-1095,INVALID_DATE,CUST-103,Catherine Lee,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,East,Pittsburgh,PA,8,129.99,0.0,20.78,Debit Card
+ORD-2024-1096,01/08/2024,CUST-107,Grace Hopper,Home Office,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,North,Boston,MA,5,99.99,0.1,23.7,Debit Card
+ORD-2024-1097,2024-11-28,CUST-106,Frank Miller,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Seattle,WA,8,42.5,0.2,6.08,Credit Card
+ORD-2024-1098,2024-04-30,CUST-115,Olivia Brown,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,North,Boston,MA,2,399.99,0.0,18.31,Bank Transfer
+ORD-2024-1099,2024-01-15,CUST-113,Mia Davis,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,East,Baltimore,MD,7,299.99,0.05,12.33,Debit Card
+ORD-2024-1100,2024-10-16,CUST-103,Catherine Lee,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,North,Philadelphia,PA,7,99.99,0.2,25.49,Debit Card
+ORD-2024-1101,2024-10-25,CUST-108,Henry Ford,Home Office,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Seattle,WA,1,299.99,0.15,32.04,PayPal
+ORD-2024-1102,2024-02-07,CUST-106,Frank Miller,Home Office,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,San Francisco,CA,5,299.99,0.15,30.36,PayPal
+ORD-2024-1103,15-07-2024,CUST-102,Bob Martinez,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Detroit,MI,10,219.99,0.1,34.78,Bank Transfer
+ORD-2024-1104,INVALID_DATE,CUST-111,Kelly Clark,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,North,Philadelphia,PA,1,299.99,0.2,27.36,Bank Transfer
+ORD-2024-1105,2024-04-27,CUST-106,Frank Miller,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,South,Dallas,TX,5,18.99,0.05,23.85,Credit Card
+ORD-2024-1106,06/07/2024,CUST-101,Alice Johnson,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,South,Atlanta,GA,5,549.99,0.1,27.42,PayPal
+ORD-2024-1107,2024-04-12,CUST-109,Isabella Garcia,Corporate,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,Central,Detroit,MI,3,42.5,0.1,32.42,Debit Card
+ORD-2024-1108,05/31/2024,CUST-106,Frank Miller,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,4,49.99,0.15,34.02,Bank Transfer
+ORD-2024-1108,05/31/2024,CUST-106,Frank Miller,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,4,49.99,0.15,34.02,Bank Transfer
+ORD-2024-1109,02/16/2024,CUST-101,Alice Johnson,Corporate,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,North,Boston,MA,6,42.5,0.1,22.54,Bank Transfer
+ORD-2024-1110,2024-02-25,CUST-108,Henry Ford,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,Central,Detroit,MI,10,129.99,0.05,,Debit Card
+ORD-2024-1111,2024-12-24,CUST-107,Grace Hopper,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,North,New York,NY,5,99.99,0.15,8.48,PayPal
+ORD-2024-1112,2024-10-02,CUST-108,Henry Ford,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Detroit,MI,10,18.99,0.05,31.56,Credit Card
+ORD-2024-1113,2024-09-07,CUST-105,Emma Watson,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,East,Pittsburgh,PA,8,14.99,0.15,33.52,Bank Transfer
+ORD-2024-1114,INVALID_DATE,CUST-106,Frank Miller,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Pittsburgh,PA,7,18.99,0.1,10.69,Credit Card
+ORD-2024-1115,2024-08-20,CUST-104,David Kim,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Chicago,IL,1,18.99,0.1,12.31,PayPal
+ORD-2024-1116,2024-10-16,CUST-114,Noah Wilson,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,Central,Chicago,IL,4,399.99,0.1,28.23,Credit Card
+ORD-2024-1117,21-05-2024,CUST-103,Catherine Lee,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,East,Pittsburgh,PA,2,42.5,0.0,8.95,Bank Transfer
+ORD-2024-1118,2024-05-01,CUST-101,Alice Johnson,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,North,New York,NY,7,299.99,0.2,8.41,Credit Card
+ORD-2024-1119,2024-08-31,CUST-106,Frank Miller,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,North,Boston,MA,9,129.99,0.05,33.36,Credit Card
+ORD-2024-1120,2024-12-03,CUST-108,Henry Ford,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,North,Boston,MA,7,1899.99,0.15,25.58,Debit Card
+ORD-2024-1121,2024-08-15,CUST-102,Bob Martinez,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Atlanta,GA,3,129.99,0.1,23.73,Bank Transfer
+ORD-2024-1122,INVALID_DATE,CUST-109,Isabella Garcia,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,Central,Minneapolis,MN,7,49.99,0.0,28.79,Credit Card
+ORD-2024-1123,2024-12-01,CUST-113,Mia Davis,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,South,Miami,FL,8,14.99,0.05,17.41,Debit Card
+ORD-2024-1124,2024-07-23,CUST-102,Bob Martinez,Corporate,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,East,Newark,NJ,5,219.99,0.1,33.61,Debit Card
+ORD-2024-1125,2024-02-04,CUST-102,Bob Martinez,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,North,Philadelphia,PA,6,219.99,0.05,21.69,Bank Transfer
+ORD-2024-1126,2024-12-09,CUST-106,Frank Miller,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,North,Boston,MA,10,219.99,0.1,15.55,PayPal
+ORD-2024-1127,2024-03-20,CUST-104,David Kim,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,2,549.99,0.1,22.22,Debit Card
+ORD-2024-1128,INVALID_DATE,CUST-114,Noah Wilson,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,Central,Chicago,IL,10,129.99,0.1,5.87,Bank Transfer
+ORD-2024-1129,12/25/2024,CUST-115,Olivia Brown,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,North,New York,NY,3,549.99,0.2,24.72,Credit Card
+ORD-2024-1130,03/13/2024,CUST-101,Alice Johnson,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,Central,Chicago,IL,7,14.99,0.15,18.61,PayPal
+ORD-2024-1131,2024-07-08,CUST-106,Frank Miller,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,North,New York,NY,3,129.99,0.05,27.63,Credit Card
+ORD-2024-1132,2024-12-11,CUST-108,Henry Ford,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,West,San Francisco,CA,8,219.99,0.15,13.2,Credit Card
+ORD-2024-1133,2024-06-25,CUST-105,Emma Watson,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Detroit,MI,9,18.99,0.1,6.36,Debit Card
+ORD-2024-1134,2024-11-02,CUST-104,David Kim,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,South,Miami,FL,-5,399.99,0.1,8.6,Debit Card
+ORD-2024-1135,2024-08-08,CUST-107,,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,South,Dallas,TX,9,14.99,0.1,7.16,Credit Card
+ORD-2024-1136,2024-08-11,CUST-115,Olivia Brown,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,10,549.99,0.15,26.28,Debit Card
+ORD-2024-1137,2024-05-28,CUST-101,Alice Johnson,Corporate,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,Central,Detroit,MI,6,99.99,0.0,18.1,Credit Card
+ORD-2024-1138,2024-05-04,CUST-107,Grace Hopper,Home Office,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,West,Seattle,WA,6,449.99,0.05,14.99,PayPal
+ORD-2024-1139,2024-02-09,CUST-102,Bob Martinez,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,South,Miami,FL,6,42.5,0.05,12.09,PayPal
+ORD-2024-1140,2024-05-11,CUST-110,Jack Robinson,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,North,New York,NY,8,18.99,0.15,27.63,Debit Card
+ORD-2024-1141,14-12-2024,CUST-110,Jack Robinson,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Detroit,MI,6,18.99,0.05,18.19,Debit Card
+ORD-2024-1142,2024-08-14,CUST-113,Mia Davis,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,North,Boston,MA,9,129.99,0.0,14.31,Debit Card
+ORD-2024-1143,2024-01-20,CUST-114,Noah Wilson,Corporate,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,North,Philadelphia,PA,10,449.99,0.2,16.53,Credit Card
+ORD-2024-1144,18-08-2024,CUST-110,Jack Robinson,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,East,Newark,NJ,8,399.99,0.2,9.53,Credit Card
+ORD-2024-1145,2024-08-18,CUST-115,Olivia Brown,Corporate,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,North,Philadelphia,PA,3,14.99,0.0,12.43,Debit Card
+ORD-2024-1146,2024-08-12,CUST-110,Jack Robinson,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Baltimore,MD,7,-10.0,0.15,28.23,Credit Card
+ORD-2024-1147,2024-11-19,CUST-102,Bob Martinez,Corporate,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,Central,Minneapolis,MN,7,449.99,0.1,12.56,PayPal
+ORD-2024-1148,2024-06-19,CUST-111,Kelly Clark,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Newark,NJ,7,549.99,0.05,22.85,Credit Card
+ORD-2024-1149,2024-06-07,CUST-111,Kelly Clark,Corporate,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,Central,Chicago,IL,7,99.99,0.2,15.85,Bank Transfer
+ORD-2024-1150,2024-06-07,CUST-104,David Kim,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Atlanta,GA,3,49.99,0.05,7.31,Credit Card
+ORD-2024-1151,09/16/2024,CUST-114,Noah Wilson,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,North,Philadelphia,PA,6,42.5,0.2,8.93,Debit Card
+ORD-2024-1152,2024-03-19,CUST-114,Noah Wilson,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Dallas,TX,8,129.99,0.0,17.33,PayPal
+ORD-2024-1153,2024-08-15,CUST-113,Mia Davis,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,South,Dallas,TX,4,49.99,0.1,33.97,Debit Card
+ORD-2024-1154,2024-04-09,CUST-110,Jack Robinson,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,East,Baltimore,MD,9,49.99,0.2,17.56,PayPal
+ORD-2024-1155,04/12/2024,CUST-103,Catherine Lee,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,Seattle,WA,9,1899.99,0.0,26.34,Credit Card
+ORD-2024-1156,2024-05-25,CUST-103,Catherine Lee,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,Central,Chicago,IL,7,49.99,0.0,33.39,PayPal
+ORD-2024-1157,18-08-2024,CUST-115,Olivia Brown,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,North,Boston,MA,9,219.99,0.1,12.07,Credit Card
+ORD-2024-1158,2024-07-10,CUST-106,Frank Miller,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,East,Pittsburgh,PA,3,14.99,0.0,13.61,Debit Card
+ORD-2024-1159,12/22/2024,CUST-113,Mia Davis,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,West,San Francisco,CA,1,49.99,0.0,5.57,PayPal
+ORD-2024-1160,2024-03-17,CUST-112,Liam Smith,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Los Angeles,CA,5,42.5,0.05,14.03,Credit Card
+ORD-2024-1161,2024-05-02,CUST-113,Mia Davis,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,8,49.99,0.2,21.08,PayPal
+ORD-2024-1162,2024-03-14,CUST-101,Alice Johnson,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,South,Dallas,TX,7,549.99,0.05,24.93,Credit Card
+ORD-2024-1163,INVALID_DATE,CUST-102,Bob Martinez,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,Central,Minneapolis,MN,9,42.5,0.0,16.71,Debit Card
+ORD-2024-1164,2024-01-23,CUST-106,Frank Miller,Corporate,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,North,Boston,MA,2,14.99,0.1,12.23,Credit Card
+ORD-2024-1165,10/24/2024,CUST-106,Frank Miller,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Newark,NJ,6,1899.99,0.05,,Debit Card
+ORD-2024-1166,2024-12-22,CUST-103,Catherine Lee,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,West,Los Angeles,CA,5,449.99,0.05,6.31,
+ORD-2024-1167,2024-01-22,CUST-105,Emma Watson,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Detroit,MI,5,219.99,0.0,27.6,PayPal
+ORD-2024-1168,2024-05-26,CUST-113,Mia Davis,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Baltimore,MD,2,18.99,0.1,18.11,Debit Card
+ORD-2024-1169,13-08-2024,CUST-107,Grace Hopper,Corporate,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,San Francisco,CA,8,99.99,0.1,32.73,Bank Transfer
+ORD-2024-1170,02/12/2024,CUST-102,Bob Martinez,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Dallas,TX,5,129.99,0.1,8.08,Bank Transfer
+ORD-2024-1171,2024-12-04,CUST-108,Henry Ford,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,West,Los Angeles,CA,8,14.99,0.1,18.41,Bank Transfer
+ORD-2024-1172,INVALID_DATE,CUST-105,Emma Watson,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,North,Philadelphia,PA,7,1899.99,0.1,20.39,PayPal
+ORD-2024-1173,2024-01-16,CUST-110,Jack Robinson,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,2,49.99,0.05,28.36,Bank Transfer
+ORD-2024-1174,2024-07-04,CUST-110,Jack Robinson,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Dallas,TX,8,129.99,0.1,16.16,Credit Card
+ORD-2024-1175,2024-10-20,CUST-106,Frank Miller,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Pittsburgh,PA,2,549.99,0.0,27.07,Debit Card
+ORD-2024-1176,2024-09-22,CUST-109,Isabella Garcia,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,East,Newark,NJ,8,299.99,0.05,34.89,Bank Transfer
+ORD-2024-1177,21-12-2024,CUST-108,Henry Ford,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,South,Atlanta,GA,8,449.99,0.05,31.96,Debit Card
+ORD-2024-1178,02/14/2024,CUST-114,Noah Wilson,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Newark,NJ,2,18.99,0.2,21.27,Bank Transfer
+ORD-2024-1179,03/21/2024,CUST-115,Olivia Brown,Home Office,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,South,Miami,FL,9,18.99,0.05,8.64,PayPal
+ORD-2024-1180,2024-03-12,CUST-108,,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Minneapolis,MN,6,549.99,0.15,29.11,PayPal
+ORD-2024-1181,09-11-2024,CUST-102,Bob Martinez,Corporate,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,West,San Francisco,CA,7,219.99,0.15,29.7,Credit Card
+ORD-2024-1182,INVALID_DATE,CUST-111,Kelly Clark,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,West,San Francisco,CA,9,49.99,0.1,8.85,PayPal
+ORD-2024-1183,2024-03-07,CUST-115,Olivia Brown,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,Central,Chicago,IL,5,449.99,0.05,9.86,PayPal
+ORD-2024-1184,26-06-2024,CUST-109,Isabella Garcia,Corporate,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,East,Pittsburgh,PA,9,449.99,0.1,8.76,Bank Transfer
+ORD-2024-1185,2024-11-10,CUST-109,Isabella Garcia,Home Office,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,Central,Minneapolis,MN,3,99.99,0.05,24.76,Bank Transfer
+ORD-2024-1186,2024-10-15,CUST-114,Noah Wilson,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,North,Philadelphia,PA,10,449.99,0.1,24.53,Debit Card
+ORD-2024-1187,2024-11-12,CUST-108,Henry Ford,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,East,Newark,NJ,5,42.5,0.15,12.35,Debit Card
+ORD-2024-1188,2024-06-01,CUST-112,Liam Smith,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,Seattle,WA,8,99.99,0.15,11.12,PayPal
+ORD-2024-1189,09-06-2024,CUST-106,Frank Miller,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,West,Los Angeles,CA,6,549.99,0.2,21.85,Bank Transfer
+ORD-2024-1190,2024-05-03,CUST-105,Emma Watson,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,South,Atlanta,GA,1,399.99,0.1,33.36,Debit Card
+ORD-2024-1191,INVALID_DATE,CUST-115,Olivia Brown,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Minneapolis,MN,6,549.99,0.05,27.89,Debit Card
+ORD-2024-1192,2024-09-20,CUST-115,Olivia Brown,Corporate,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,New York,NY,7,49.99,0.2,18.72,PayPal
+ORD-2024-1193,2024-04-20,CUST-101,Alice Johnson,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,San Francisco,CA,8,299.99,0.1,21.1,Credit Card
+ORD-2024-1194,2024-08-08,CUST-105,Emma Watson,Home Office,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,West,Seattle,WA,1,549.99,0.15,6.53,PayPal
+ORD-2024-1195,2024-07-04,CUST-102,Bob Martinez,Corporate,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,San Francisco,CA,5,42.5,0.2,25.41,Credit Card
+ORD-2024-1196,INVALID_DATE,CUST-107,Grace Hopper,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,Central,Detroit,MI,3,549.99,0.05,23.07,Debit Card
+ORD-2024-1197,2024-09-13,CUST-101,Alice Johnson,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,East,Baltimore,MD,9,14.99,0.15,9.47,PayPal
+ORD-2024-1198,16-06-2024,CUST-106,Frank Miller,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Minneapolis,MN,5,219.99,0.2,15.09,Debit Card
+ORD-2024-1199,2024-10-15,CUST-114,Noah Wilson,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,East,Newark,NJ,2,549.99,0.15,22.51,Credit Card
+ORD-2024-1200,2024-11-01,CUST-111,Kelly Clark,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Dallas,TX,1,129.99,0.2,19.41,Debit Card
+ORD-2024-1201,03/16/2024,CUST-104,David Kim,Consumer,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,North,New York,NY,-1,129.99,0.15,14.41,PayPal
+ORD-2024-1202,2024-07-30,CUST-107,Grace Hopper,Home Office,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,West,San Francisco,CA,1,129.99,0.05,20.56,Bank Transfer
+ORD-2024-1203,2024-12-05,CUST-107,Grace Hopper,Corporate,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,West,San Francisco,CA,6,99.99,0.2,15.63,Bank Transfer
+ORD-2024-1204,2024-11-08,CUST-104,David Kim,Corporate,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,East,Pittsburgh,PA,5,42.5,0.1,26.15,Debit Card
+ORD-2024-1205,2024-06-11,CUST-109,Isabella Garcia,Home Office,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,East,Pittsburgh,PA,10,299.99,0.2,16.39,Debit Card
+ORD-2024-1206,INVALID_DATE,CUST-113,Mia Davis,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,North,Boston,MA,2,299.99,0.1,32.72,Bank Transfer
+ORD-2024-1207,2024-09-02,CUST-114,Noah Wilson,Home Office,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,Central,Minneapolis,MN,5,299.99,0.05,8.28,PayPal
+ORD-2024-1208,2024-05-04,CUST-115,Olivia Brown,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,South,Atlanta,GA,2,399.99,0.15,14.91,Debit Card
+ORD-2024-1209,2024-02-21,CUST-103,Catherine Lee,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,South,Miami,FL,8,42.5,0.15,24.52,Bank Transfer
+ORD-2024-1210,2024-06-13,CUST-101,Alice Johnson,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,Central,Chicago,IL,9,18.99,0.0,32.4,PayPal
+ORD-2024-1211,01-08-2024,CUST-103,Catherine Lee,Consumer,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,West,Los Angeles,CA,5,219.99,0.0,5.28,Credit Card
+ORD-2024-1212,2024-06-20,CUST-111,Kelly Clark,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Los Angeles,CA,9,42.5,0.15,13.19,Credit Card
+ORD-2024-1213,2024-06-18,CUST-108,Henry Ford,Home Office,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,South,Atlanta,GA,6,299.99,0.1,22.03,PayPal
+ORD-2024-1214,2024-03-30,CUST-111,Kelly Clark,Corporate,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Detroit,MI,2,219.99,0.15,25.08,PayPal
+ORD-2024-1215,2024-03-12,CUST-115,Olivia Brown,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Baltimore,MD,4,1899.99,0.15,27.61,Bank Transfer
+ORD-2024-1216,2024-06-03,CUST-110,Jack Robinson,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,East,Newark,NJ,4,299.99,0.0,25.03,Debit Card
+ORD-2024-1217,2024-06-06,CUST-111,Kelly Clark,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,East,Newark,NJ,2,14.99,0.1,16.03,PayPal
+ORD-2024-1218,INVALID_DATE,CUST-108,Henry Ford,Consumer,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,Central,Detroit,MI,7,49.99,0.2,32.38,PayPal
+ORD-2024-1219,2024-05-06,CUST-110,Jack Robinson,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,San Francisco,CA,6,-10.0,0.0,32.52,Credit Card
+ORD-2024-1220,02/01/2024,CUST-115,Olivia Brown,Home Office,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,Central,Minneapolis,MN,3,399.99,0.05,,Debit Card
+ORD-2024-1221,2024-02-29,CUST-112,Liam Smith,Home Office,PROD-FUR-2004,LED Desk Task Lamp,Furniture,Furnishings,North,Philadelphia,PA,8,49.99,0.0,18.6,Debit Card
+ORD-2024-1222,2024-08-21,CUST-109,Isabella Garcia,Corporate,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,East,Newark,NJ,1,18.99,0.15,12.63,Credit Card
+ORD-2024-1223,2024-04-21,CUST-101,Alice Johnson,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,North,Philadelphia,PA,1,549.99,0.0,34.58,Debit Card
+ORD-2024-1224,2024-01-17,CUST-103,Catherine Lee,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,West,Seattle,WA,7,18.99,0.15,31.09,Debit Card
+ORD-2024-1225,2024-07-11,CUST-111,,Home Office,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,East,Pittsburgh,PA,3,99.99,0.2,16.79,PayPal
+ORD-2024-1226,04/24/2024,CUST-113,Mia Davis,Consumer,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,San Francisco,CA,9,299.99,0.15,20.96,PayPal
+ORD-2024-1227,2024-05-06,CUST-103,Catherine Lee,Corporate,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,North,New York,NY,7,399.99,0.2,27.98,Credit Card
+ORD-2024-1228,2024-05-03,CUST-102,Bob Martinez,Home Office,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,West,San Francisco,CA,1,1899.99,0.05,27.22,Debit Card
+ORD-2024-1229,2024-08-12,CUST-104,David Kim,Consumer,PROD-TEC-1003,Logitech MX Master 3S Mouse,Technology,Accessories,Central,Detroit,MI,4,99.99,0.2,14.57,Bank Transfer
+ORD-2024-1230,2024-05-01,CUST-103,Catherine Lee,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,South,Miami,FL,5,42.5,0.1,6.83,PayPal
+ORD-2024-1231,2024-11-16,CUST-109,Isabella Garcia,Corporate,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Newark,NJ,7,1899.99,0.2,14.56,Debit Card
+ORD-2024-1232,2024-07-28,CUST-107,Grace Hopper,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Los Angeles,CA,4,42.5,0.1,30.73,PayPal
+ORD-2024-1233,25-08-2024,CUST-109,Isabella Garcia,Corporate,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,Central,Minneapolis,MN,3,219.99,0.15,12.29,PayPal
+ORD-2024-1234,2024-06-18,CUST-115,Olivia Brown,Corporate,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,North,Philadelphia,PA,4,549.99,0.0,13.05,Credit Card
+ORD-2024-1235,2024-02-07,CUST-113,Mia Davis,Home Office,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,Central,Chicago,IL,8,14.99,0.05,31.08,Bank Transfer
+ORD-2024-1236,INVALID_DATE,CUST-101,Alice Johnson,Consumer,PROD-TEC-1004,Sony WH-1000XM5 Headphones,Technology,Audio,North,Philadelphia,PA,8,399.99,0.05,25.87,PayPal
+ORD-2024-1237,22-07-2024,CUST-109,Isabella Garcia,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Seattle,WA,9,299.99,0.1,14.25,Bank Transfer
+ORD-2024-1238,19-09-2024,CUST-108,Henry Ford,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,West,Seattle,WA,4,14.99,0.1,14.39,Credit Card
+ORD-2024-1239,15-10-2024,CUST-112,Liam Smith,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,East,Newark,NJ,10,1899.99,0.2,26.6,Bank Transfer
+ORD-2024-1240,2024-03-19,CUST-104,David Kim,Corporate,PROD-OFF-3002,Heavy-Duty Cross-Cut Shredder,Office Supplies,Equipment,South,Miami,FL,9,129.99,0.1,12.72,Debit Card
+ORD-2024-1241,11/24/2024,CUST-108,Henry Ford,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,East,Pittsburgh,PA,3,14.99,0.2,19.65,Credit Card
+ORD-2024-1242,2024-09-25,CUST-114,Noah Wilson,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,North,New York,NY,7,18.99,0.05,30.28,PayPal
+ORD-2024-1243,02/04/2024,CUST-101,Alice Johnson,Consumer,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Seattle,WA,1,42.5,0.2,24.13,Debit Card
+ORD-2024-1244,2024-12-03,CUST-101,Alice Johnson,Home Office,PROD-OFF-3001,Premium Laser Copy Paper (5 Reams),Office Supplies,Paper,West,Los Angeles,CA,1,42.5,0.2,26.67,Bank Transfer
+ORD-2024-1245,2024-01-09,CUST-112,Liam Smith,Home Office,PROD-FUR-2003,Solid Oak Bookshelf,Furniture,Storage,South,Atlanta,GA,2,219.99,0.2,9.47,PayPal
+ORD-2024-1246,2024-11-13,CUST-114,Noah Wilson,Corporate,PROD-FUR-2001,Ergonomic Mesh Office Chair,Furniture,Chairs,West,Los Angeles,CA,6,299.99,0.15,18.77,PayPal
+ORD-2024-1247,2024-12-22,CUST-111,Kelly Clark,Consumer,PROD-OFF-3003,Gel Ink Rollerball Pens (Pack of 12),Office Supplies,Pens,North,New York,NY,7,18.99,0.15,16.32,Debit Card
+ORD-2024-1248,2024-01-29,CUST-112,Liam Smith,Consumer,PROD-TEC-1002,Dell UltraSharp 27 Monitor,Technology,Monitors,West,Seattle,WA,6,449.99,0.2,34.32,Credit Card
+ORD-2024-1249,27-09-2024,CUST-104,David Kim,Consumer,PROD-OFF-3004,Expandable Accordion File Folder,Office Supplies,Storage,Central,Detroit,MI,5,14.99,0.0,32.72,
+ORD-2024-1250,2024-10-05,CUST-101,Alice Johnson,Consumer,PROD-FUR-2002,Standing Desk 60x30,Furniture,Desks,North,New York,NY,10,549.99,0.05,27.57,Debit Card

@@ -1,0 +1,37 @@
+# Python Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sensitive environment variables
+.env
+
+# Logs and outputs (keep folder structure with .gitkeep)
+logs/*.log
+reports/*.json
+reports/*.csv
+data/processed/*.csv
+data/rejected/*.csv
+
+# Keep directory structures intact
+!.gitkeep
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Airflow local artifacts
+airflow/logs/
+airflow/*.pid
+airflow/*.db
