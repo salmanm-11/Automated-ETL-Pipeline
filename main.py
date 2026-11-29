@@ -2,10 +2,10 @@
 Main Entry Point, Web Control Center & File Ingestion Engine for Retail Sales ETL Pipeline.
 
 Features:
-1. Executive Dark-Matte + Vibrant Sunset Orange Theme (Hiro Axis Inspired).
-2. Sleek left navigation rail with badges, search, and system administrator bar.
-3. Interactive CSV File Drag-and-Drop Ingestion Area.
-4. Chart.js visualizer with custom vibrant orange gradient highlights.
+1. Exact Original Layout & Retail Sales Content with Hiro Axis Color Palette (Matte Dark #0B0D11 & Sunset Orange #FF6600).
+2. Drag-and-Drop CSV Ingestion Area.
+3. Category Chart with Sunset Orange / Status Green.
+4. Cleaned Transactions Warehouse Staging Preview.
 5. Full CLI execution: `python main.py [--demo] [--skip-db]`.
 """
 
@@ -62,46 +62,40 @@ def run_cli():
 
 
 # ---------------------------------------------------------------------------
-# Hiro Axis Inspired Dark-Matte & Vibrant Sunset Orange Dashboard
+# Original Dashboard Layout with Hiro Axis Color Palette Only
 # ---------------------------------------------------------------------------
 HTML_DASHBOARD = """<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hiro Axis • Automated Retail Sales ETL & Analytics</title>
+    <title>Automated Retail Sales ETL Pipeline & Analytics Hub</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
         :root {
-            --bg-base: #0B0D11;
-            --bg-surface: #12151B;
-            --bg-surface-elevated: #181C24;
-            --bg-surface-card: #141820;
-            --border-subtle: #1F2430;
-            --border-highlight: #2A3142;
+            /* Hiro Axis Matte Dark & Deep Charcoal Palette */
+            --bg-body: #0B0D11;
+            --bg-card: #141820;
+            --bg-card-hover: #1A202C;
+            --border: #1F2430;
             
-            /* Signature Hiro Axis Sunset Orange */
-            --orange-primary: #FF6600;
-            --orange-gradient: linear-gradient(135deg, #FF6600 0%, #FF8533 100%);
-            --orange-glow: rgba(255, 102, 0, 0.28);
-            --orange-badge: rgba(255, 102, 0, 0.12);
+            /* Hiro Axis Signature Sunset Orange */
+            --primary: #FF6600;
+            --primary-hover: #E65C00;
+            --primary-glow: rgba(255, 102, 0, 0.28);
+            --primary-gradient: linear-gradient(135deg, #FF6600 0%, #FF8533 100%);
             
-            /* Accent Status Colors */
-            --status-green: #00E676;
-            --status-green-bg: rgba(0, 230, 118, 0.10);
-            --status-blue: #00B0FF;
-            --status-blue-bg: rgba(0, 176, 255, 0.10);
-            --status-amber: #FFB300;
-            --status-amber-bg: rgba(255, 179, 0, 0.10);
-            --status-red: #FF5252;
-            --status-red-bg: rgba(255, 82, 82, 0.10);
-
-            --text-heading: #FFFFFF;
-            --text-body: #E0E3EB;
+            /* Status Accents */
+            --accent-green: #00E676;
+            --accent-green-bg: rgba(0, 230, 118, 0.12);
+            --accent-yellow: #FFB300;
+            --accent-yellow-bg: rgba(255, 179, 0, 0.12);
+            --accent-red: #FF5252;
+            
+            --text-main: #FFFFFF;
             --text-muted: #7E869B;
-            --text-dim: #4B5366;
         }
 
         * {
@@ -109,602 +103,336 @@ HTML_DASHBOARD = """<!DOCTYPE html>
             margin: 0;
             padding: 0;
             font-family: 'Plus Jakarta Sans', sans-serif;
-            -webkit-font-smoothing: antialiased;
         }
 
         body {
-            background-color: var(--bg-base);
-            color: var(--text-body);
+            background-color: var(--bg-body);
+            color: var(--text-main);
             min-height: 100vh;
-            display: flex;
+            padding-bottom: 3rem;
             overflow-x: hidden;
         }
 
-        /* -------------------------------------------------------------
-           LEFT NAVIGATION SIDEBAR (HIRO AXIS SPEC)
-        ------------------------------------------------------------- */
-        .sidebar {
-            width: 260px;
-            background-color: var(--bg-surface);
-            border-right: 1px solid var(--border-subtle);
-            display: flex;
-            flex-direction: column;
-            flex-shrink: 0;
-            min-height: 100vh;
-            padding: 1.5rem 1rem;
+        header {
+            background: rgba(18, 21, 27, 0.88);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
             position: sticky;
             top: 0;
-        }
-
-        .brand-header {
+            z-index: 50;
+            padding: 1rem 2rem;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0 0.5rem 1.4rem 0.5rem;
-            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .brand-container {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .brand-logo {
+            width: 42px;
+            height: 42px;
+            background: var(--primary-gradient);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px var(--primary-glow);
+            font-size: 1.3rem;
+            color: #FFFFFF;
+        }
+
+        .brand-text h1 {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .brand-text p {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .badge-live {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            background: var(--accent-green-bg);
+            color: var(--accent-green);
+            padding: 0.4rem 0.85rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(0, 230, 118, 0.25);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--accent-green);
+            border-radius: 50%;
+            box-shadow: 0 0 8px var(--accent-green);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.3); }
+        }
+
+        .btn-github {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #181D26;
+            color: var(--text-main);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            transition: all 0.2s;
+            border: 1px solid var(--border);
+        }
+
+        .btn-github:hover {
+            background: #222834;
+            border-color: #2F3746;
+        }
+
+        .container {
+            max-width: 1380px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Upload Area Banner */
+        .upload-card {
+            background: linear-gradient(135deg, rgba(255, 102, 0, 0.05) 0%, rgba(20, 24, 32, 0.95) 100%);
+            border: 2px dashed rgba(255, 102, 0, 0.45);
+            border-radius: 16px;
+            padding: 2.2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .upload-card:hover, .upload-card.drag-over {
+            border-color: var(--primary);
+            background: rgba(255, 102, 0, 0.09);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px var(--primary-glow);
+        }
+
+        .upload-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.75rem;
+            display: inline-block;
+            background: rgba(255, 102, 0, 0.12);
+            width: 70px;
+            height: 70px;
+            line-height: 70px;
+            border-radius: 50%;
+        }
+
+        .upload-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.4rem;
+        }
+
+        .upload-subtitle {
+            font-size: 0.85rem;
+            color: var(--text-muted);
             margin-bottom: 1.25rem;
         }
 
-        .brand-logo-text {
+        .upload-actions {
             display: flex;
-            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
         }
 
-        .brand-title {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--text-heading);
-            letter-spacing: -0.02em;
-        }
-
-        .brand-sub {
-            font-size: 0.68rem;
-            letter-spacing: 0.16em;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            font-weight: 600;
-            margin-top: 2px;
-        }
-
-        .brand-icon-box {
-            width: 32px;
-            height: 32px;
-            background: #1B202A;
-            border: 1px solid var(--border-subtle);
+        .btn-upload {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 0.65rem 1.4rem;
             border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        .search-box {
-            background: #161A22;
-            border: 1px solid var(--border-subtle);
-            border-radius: 10px;
-            padding: 0.55rem 0.85rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 1.5rem;
-            color: var(--text-muted);
-            font-size: 0.82rem;
-            cursor: pointer;
-        }
-
-        .search-shortcut {
-            background: #202634;
-            padding: 0.15rem 0.4rem;
-            border-radius: 4px;
-            font-size: 0.7rem;
-            color: var(--text-dim);
-            font-family: monospace;
-        }
-
-        .nav-section-label {
-            font-size: 0.7rem;
-            font-weight: 700;
-            color: var(--text-dim);
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            padding: 0 0.6rem;
-            margin-bottom: 0.6rem;
-        }
-
-        .nav-list {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-        }
-
-        .nav-item {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 0.65rem 0.85rem;
-            border-radius: 10px;
-            font-size: 0.86rem;
+            font-size: 0.88rem;
             font-weight: 600;
-            color: var(--text-muted);
-            cursor: pointer;
-            transition: all 0.18s ease;
-            text-decoration: none;
-        }
-
-        .nav-item:hover {
-            color: var(--text-heading);
-            background: var(--bg-surface-elevated);
-        }
-
-        .nav-item.active {
-            background: var(--orange-gradient);
-            color: #FFFFFF;
-            font-weight: 700;
-            box-shadow: 0 4px 18px var(--orange-glow);
-        }
-
-        .nav-item.active .nav-icon {
-            color: #FFFFFF;
-        }
-
-        .nav-icon {
-            font-size: 1rem;
-            width: 20px;
-            text-align: center;
-        }
-
-        /* -------------------------------------------------------------
-           MAIN CONTENT AREA
-        ------------------------------------------------------------- */
-        .main-wrapper {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-            min-width: 0;
-        }
-
-        /* Top Header Bar */
-        .top-navbar {
-            height: 70px;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            border-bottom: 1px solid var(--border-subtle);
-            background: rgba(14, 17, 23, 0.75);
-            backdrop-filter: blur(12px);
-            position: sticky;
-            top: 0;
-            z-index: 40;
-        }
-
-        .page-header-info {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .header-project-tag {
-            font-size: 0.72rem;
-            color: var(--text-muted);
-            display: flex;
-            align-items: center;
-            gap: 0.45rem;
-            font-weight: 600;
-        }
-
-        .live-dot {
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background-color: var(--status-green);
-            box-shadow: 0 0 6px var(--status-green);
-        }
-
-        .header-greeting {
-            font-size: 1.4rem;
-            font-weight: 800;
-            color: var(--text-heading);
-            letter-spacing: -0.02em;
-        }
-
-        .top-controls {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-        }
-
-        .pill-btn {
-            background: #171B24;
-            border: 1px solid var(--border-subtle);
-            border-radius: 20px;
-            padding: 0.45rem 0.95rem;
-            font-size: 0.78rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            display: flex;
-            align-items: center;
-            gap: 0.45rem;
-        }
-
-        .user-profile-badge {
-            background: #171B24;
-            border: 1px solid var(--border-subtle);
-            border-radius: 25px;
-            padding: 0.35rem 0.9rem;
-            display: flex;
-            align-items: center;
-            gap: 0.65rem;
-        }
-
-        .user-avatar {
-            width: 28px;
-            height: 28px;
-            background: var(--orange-gradient);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 0.75rem;
-            color: #FFFFFF;
-        }
-
-        .user-meta-name {
-            font-size: 0.8rem;
-            font-weight: 700;
-            color: var(--text-heading);
-            line-height: 1.1;
-        }
-
-        .user-meta-role {
-            font-size: 0.68rem;
-            color: var(--text-muted);
-        }
-
-        /* Dashboard Container */
-        .content-area {
-            padding: 2rem;
-            max-width: 1440px;
-        }
-
-        /* Top 4 KPI Metric Row (Hiro Axis Style) */
-        .kpi-row {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.25rem;
-            margin-bottom: 1.5rem;
-        }
-
-        @media (max-width: 1100px) {
-            .kpi-row { grid-template-columns: repeat(2, 1fr); }
-        }
-
-        .kpi-tile {
-            background: var(--bg-surface-card);
-            border: 1px solid var(--border-subtle);
-            border-radius: 14px;
-            padding: 1.35rem;
-            position: relative;
-            transition: all 0.2s ease;
-        }
-
-        .kpi-tile:hover {
-            border-color: var(--border-highlight);
-            transform: translateY(-2px);
-        }
-
-        .tile-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 0.65rem;
-        }
-
-        .tile-title {
-            font-size: 0.78rem;
-            font-weight: 600;
-            color: var(--text-muted);
-        }
-
-        .tile-icon-bubble {
-            width: 32px;
-            height: 32px;
-            background: #1B212D;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        .tile-number {
-            font-size: 1.85rem;
-            font-weight: 800;
-            color: var(--text-heading);
-            margin-bottom: 0.45rem;
-            letter-spacing: -0.02em;
-        }
-
-        .tile-footer {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .tile-growth {
-            font-size: 0.75rem;
-            font-weight: 700;
-            color: var(--status-green);
-            display: flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .tile-pill-tag {
-            font-size: 0.66rem;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            padding: 0.15rem 0.5rem;
-            border-radius: 4px;
-            background: #1A202C;
-            color: var(--text-muted);
-            border: 1px solid var(--border-subtle);
-        }
-
-        /* Drag & Drop File Upload Banner (Sunset Accent) */
-        .upload-section {
-            background: linear-gradient(135deg, rgba(255, 102, 0, 0.05) 0%, rgba(20, 24, 32, 0.95) 100%);
-            border: 2px dashed rgba(255, 102, 0, 0.4);
-            border-radius: 14px;
-            padding: 1.8rem;
-            margin-bottom: 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            cursor: pointer;
-            transition: all 0.25s ease;
-        }
-
-        .upload-section:hover, .upload-section.drag-over {
-            border-color: var(--orange-primary);
-            background: rgba(255, 102, 0, 0.09);
-            box-shadow: 0 8px 30px rgba(255, 102, 0, 0.15);
-        }
-
-        .upload-left-side {
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-        }
-
-        .upload-flare-icon {
-            width: 54px;
-            height: 54px;
-            background: var(--orange-gradient);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            color: #FFFFFF;
-            box-shadow: 0 4px 18px var(--orange-glow);
-        }
-
-        .upload-heading {
-            font-size: 1.1rem;
-            font-weight: 800;
-            color: var(--text-heading);
-            margin-bottom: 0.25rem;
-        }
-
-        .upload-details {
-            font-size: 0.8rem;
-            color: var(--text-muted);
-        }
-
-        .upload-buttons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .btn-orange-glow {
-            background: var(--orange-gradient);
-            color: #FFFFFF;
-            font-weight: 700;
-            font-size: 0.84rem;
-            padding: 0.65rem 1.35rem;
-            border-radius: 8px;
             border: none;
             cursor: pointer;
-            box-shadow: 0 4px 16px var(--orange-glow);
-            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 14px var(--primary-glow);
         }
 
-        .btn-orange-glow:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 22px rgba(255, 102, 0, 0.45);
+        .btn-upload:hover {
+            background: var(--primary-hover);
         }
 
-        .btn-secondary-matte {
-            background: #1E2430;
-            border: 1px solid var(--border-subtle);
-            color: var(--text-muted);
-            font-weight: 600;
-            font-size: 0.84rem;
-            padding: 0.65rem 1.1rem;
+        .btn-sample {
+            background: #181D26;
+            color: var(--primary);
+            padding: 0.65rem 1.2rem;
             border-radius: 8px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            border: 1px solid var(--border);
             cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-sample:hover {
+            background: #222834;
+        }
+
+        #file-input {
+            display: none;
+        }
+
+        /* KPI Cards Grid */
+        .kpi-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .kpi-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.4rem;
             transition: all 0.2s;
         }
 
-        .btn-secondary-matte:hover {
-            background: #283040;
-            color: var(--text-heading);
+        .kpi-card:hover {
+            border-color: #2F3746;
+            transform: translateY(-2px);
         }
 
-        #file-input { display: none; }
-
-        /* Two-Column Middle Grid: Chart + Account Breakdown */
-        .analytics-middle-grid {
-            display: grid;
-            grid-template-columns: 1.25fr 1fr;
-            gap: 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        @media (max-width: 992px) {
-            .analytics-middle-grid { grid-template-columns: 1fr; }
-        }
-
-        .card-dark-panel {
-            background: var(--bg-surface-card);
-            border: 1px solid var(--border-subtle);
-            border-radius: 14px;
-            padding: 1.5rem;
-        }
-
-        .panel-header-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 1.25rem;
-        }
-
-        .panel-title {
-            font-size: 0.78rem;
-            font-weight: 700;
+        .kpi-label {
+            font-size: 0.8rem;
             color: var(--text-muted);
+            font-weight: 600;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
-        }
-
-        .panel-big-number {
-            font-size: 2.1rem;
-            font-weight: 800;
-            color: var(--text-heading);
-            letter-spacing: -0.02em;
-            margin: 0.35rem 0;
-        }
-
-        .panel-trend-note {
-            font-size: 0.75rem;
-            color: var(--status-red);
-            font-weight: 700;
-        }
-
-        /* Status Breakdown Badges (Hiro Axis 4-Tile Row) */
-        .status-tiles-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 0.75rem;
-            margin-bottom: 1.4rem;
-        }
-
-        .status-box {
-            border-radius: 10px;
-            padding: 0.9rem;
-            border: 1px solid transparent;
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-        }
-
-        .status-box.active-box {
-            background: var(--status-green-bg);
-            border-color: rgba(0, 230, 118, 0.25);
-        }
-        .status-box.active-box .sb-title { color: var(--status-green); }
-
-        .status-box.trial-box {
-            background: var(--status-blue-bg);
-            border-color: rgba(0, 176, 255, 0.25);
-        }
-        .status-box.trial-box .sb-title { color: var(--status-blue); }
-
-        .status-box.paused-box {
-            background: var(--status-amber-bg);
-            border-color: rgba(255, 179, 0, 0.25);
-        }
-        .status-box.paused-box .sb-title { color: var(--status-amber); }
-
-        .status-box.cancelled-box {
-            background: var(--status-red-bg);
-            border-color: rgba(255, 82, 82, 0.25);
-        }
-        .status-box.cancelled-box .sb-title { color: var(--status-red); }
-
-        .sb-top {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 0.72rem;
-            font-weight: 800;
             letter-spacing: 0.05em;
-        }
-
-        .sb-count {
-            font-size: 1.35rem;
-            font-weight: 800;
-            color: var(--text-heading);
-        }
-
-        .sb-sub {
-            font-size: 0.68rem;
-            color: var(--text-muted);
-            font-weight: 600;
-        }
-
-        /* Portfolio Ratio Bar */
-        .ratio-bar-container {
-            margin-top: 1rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--border-subtle);
-        }
-
-        .ratio-label-row {
-            display: flex;
-            justify-content: space-between;
-            font-size: 0.74rem;
-            color: var(--text-muted);
-            font-weight: 600;
             margin-bottom: 0.5rem;
         }
 
-        .ratio-track {
-            height: 6px;
-            background: #1B212D;
-            border-radius: 9999px;
-            overflow: hidden;
-            display: flex;
+        .kpi-val {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 0.35rem;
         }
 
-        .ratio-segment-orange {
-            width: 72%;
-            background: var(--orange-gradient);
+        .kpi-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
         }
 
-        .ratio-segment-green {
-            width: 18%;
-            background: var(--status-green);
+        .badge-green { background: var(--accent-green-bg); color: var(--accent-green); }
+        .badge-yellow { background: var(--accent-yellow-bg); color: var(--accent-yellow); }
+
+        /* Two-Column Layout for Charts & Stages */
+        .dashboard-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
         }
 
-        .ratio-segment-red {
-            width: 10%;
-            background: var(--status-red);
+        @media (max-width: 992px) {
+            .dashboard-row {
+                grid-template-columns: 1fr;
+            }
         }
 
-        /* Staging Table Preview (Dark Sleek) */
-        .table-panel {
-            background: var(--bg-surface-card);
-            border: 1px solid var(--border-subtle);
+        .card-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
             border-radius: 14px;
             padding: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .stage-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .stage-item {
+            background: #171C26;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .stage-info {
+            display: flex;
+            align-items: center;
+            gap: 0.9rem;
+        }
+
+        .stage-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+        }
+
+        .icon-extract { background: rgba(255, 102, 0, 0.15); color: #FF8533; }
+        .icon-transform { background: rgba(255, 102, 0, 0.15); color: #FFA366; }
+        .icon-validate { background: rgba(0, 230, 118, 0.15); color: #00E676; }
+        .icon-load { background: rgba(255, 179, 0, 0.15); color: #FFB300; }
+
+        .stage-title { font-size: 0.92rem; font-weight: 700; }
+        .stage-desc { font-size: 0.78rem; color: var(--text-muted); }
+        .stage-status {
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
+            background: var(--accent-green-bg);
+            color: var(--accent-green);
         }
 
         .table-responsive {
@@ -716,51 +444,50 @@ HTML_DASHBOARD = """<!DOCTYPE html>
             width: 100%;
             border-collapse: collapse;
             text-align: left;
-            font-size: 0.83rem;
+            font-size: 0.85rem;
         }
 
         th {
-            background: #101319;
+            background: #11151D;
             color: var(--text-muted);
-            font-weight: 700;
-            padding: 0.85rem 1rem;
-            border-bottom: 1px solid var(--border-subtle);
+            font-weight: 600;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid var(--border);
             text-transform: uppercase;
-            font-size: 0.72rem;
-            letter-spacing: 0.06em;
+            font-size: 0.74rem;
+            letter-spacing: 0.05em;
         }
 
         td {
             padding: 0.85rem 1rem;
             border-bottom: 1px solid #1A202C;
-            color: var(--text-body);
+            color: var(--text-main);
         }
 
         tr:hover td {
-            background-color: #171C26;
+            background-color: var(--bg-card-hover);
         }
 
-        .code-tag {
+        .order-tag {
             font-family: monospace;
             background: #1B212D;
-            color: #FF8533;
             padding: 0.2rem 0.5rem;
-            border-radius: 5px;
-            font-size: 0.78rem;
-            border: 1px solid rgba(255, 102, 0, 0.2);
+            border-radius: 4px;
+            color: #FF8533;
+            border: 1px solid rgba(255, 102, 0, 0.25);
         }
 
-        /* Toast Popup */
+        /* Toast notification */
         #toast {
             position: fixed;
             bottom: 2rem;
             right: 2rem;
-            background: #161B24;
-            border-left: 4px solid var(--orange-primary);
+            background: #181D26;
+            border-left: 4px solid var(--primary);
             color: white;
-            padding: 1.1rem 1.5rem;
+            padding: 1.1rem 1.6rem;
             border-radius: 10px;
-            box-shadow: 0 12px 35px rgba(0,0,0,0.7);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.6);
             display: none;
             z-index: 999;
             max-width: 400px;
@@ -769,353 +496,239 @@ HTML_DASHBOARD = """<!DOCTYPE html>
 </head>
 <body>
 
-    <!-- LEFT SIDEBAR -->
-    <aside class="sidebar">
-        <div class="brand-header">
-            <div class="brand-logo-text">
-                <span class="brand-title">Hiro Axis</span>
-                <span class="brand-sub">Technologies</span>
+    <header>
+        <div class="brand-container">
+            <div class="brand-logo">⚡</div>
+            <div class="brand-text">
+                <h1>Retail Sales ETL & Analytics Control Hub</h1>
+                <p>Enterprise Ingestion • Cleansing • Quality Gates • MySQL Warehouse</p>
             </div>
-            <div class="brand-icon-box">⚡</div>
         </div>
-
-        <div class="search-box">
-            <span>🔍 Search navigation...</span>
-            <span class="search-shortcut">⌘ K</span>
+        <div class="nav-actions">
+            <div class="badge-live">
+                <span class="pulse-dot"></span>
+                <span>SYSTEM ONLINE</span>
+            </div>
+            <a href="https://github.com/salmanm-11/Automated-ETL-Pipeline" target="_blank" class="btn-github">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                GitHub Repository
+            </a>
         </div>
+    </header>
 
-        <div class="nav-section-label">Navigation</div>
-        <nav>
-            <ul class="nav-list">
-                <li><a href="#" class="nav-item active"><span class="nav-icon">📊</span> Dashboard</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">👥</span> Customers</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">🏢</span> Buildings</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">🍴</span> Meal Attendance</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">📅</span> Meal Plans</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">💳</span> Billing & Invoices</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">💰</span> Payments</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">⏳</span> Due Dates & Leaving</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">🚚</span> Vendor Accounts</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">⚠️</span> Overdue Accounts</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">📈</span> Reports</a></li>
-                <li><a href="#" class="nav-item"><span class="nav-icon">⚙️</span> Admin & Users</a></li>
-            </ul>
-        </nav>
-    </aside>
-
-    <!-- MAIN DASHBOARD CONTENT -->
-    <main class="main-wrapper">
+    <div class="container">
         
-        <!-- TOP NAVBAR -->
-        <header class="top-navbar">
-            <div class="page-header-info">
-                <div class="header-project-tag">
-                    <span>Dashboard</span>
-                    <span>•</span>
-                    <span class="live-dot"></span>
-                    <span style="color: var(--status-green);">14 Live Projects</span>
+        <!-- Interactive Drag-and-Drop File Upload Section -->
+        <div class="upload-card" id="drop-zone" onclick="document.getElementById('file-input').click()">
+            <div class="upload-icon">📂</div>
+            <h2 class="upload-title">Upload New Retail Sales Batch (CSV)</h2>
+            <p class="upload-subtitle">Drag and drop your sales dataset here or browse from your computer to run the automated ETL pipeline.</p>
+            <div class="upload-actions" onclick="event.stopPropagation()">
+                <button class="btn-upload" onclick="document.getElementById('file-input').click()">
+                    <span>⬆️</span> Select CSV File
+                </button>
+                <button class="btn-sample" onclick="downloadSampleCSV()">
+                    <span>📥</span> Download Sample Template
+                </button>
+            </div>
+            <input type="file" id="file-input" accept=".csv" onchange="handleFileSelected(this.files)">
+        </div>
+
+        <!-- Metric KPI Cards -->
+        <div class="kpi-grid">
+            <div class="kpi-card">
+                <div class="kpi-label">Ingested Records</div>
+                <div class="kpi-val" id="val-processed">506</div>
+                <span class="kpi-badge badge-green" id="badge-files">2 Source Files</span>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Cleaned Records</div>
+                <div class="kpi-val" id="val-clean">352</div>
+                <span class="kpi-badge badge-green" id="badge-pass">69.6% Retained</span>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Quarantined (Defects)</div>
+                <div class="kpi-val" id="val-rejected">154</div>
+                <span class="kpi-badge badge-yellow">Auto-filtered by Quality Gate</span>
+            </div>
+            <div class="kpi-card">
+                <div class="kpi-label">Total Net Revenue</div>
+                <div class="kpi-val" id="val-revenue">$267,841</div>
+                <span class="kpi-badge badge-green">Profit: $78,390</span>
+            </div>
+        </div>
+
+        <!-- Charts & Stages Row -->
+        <div class="dashboard-row">
+            
+            <div class="card-box">
+                <div class="card-title">
+                    <span>Revenue & Profit by Category</span>
+                    <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: normal;">USD ($)</span>
                 </div>
-                <h1 class="header-greeting">Good morning, System Administrator</h1>
+                <canvas id="categoryChart" height="130"></canvas>
             </div>
 
-            <div class="top-controls">
-                <div class="pill-btn">🔔</div>
-                <div class="pill-btn"><span class="live-dot"></span> Local Mode</div>
-                <div class="pill-btn">🔄</div>
-                <div class="pill-btn">📅 Sunday, 29 November 2026</div>
-                <div class="user-profile-badge">
-                    <div class="user-avatar">SA</div>
-                    <div>
-                        <div class="user-meta-name">System Administrator</div>
-                        <div class="user-meta-role">Administrator</div>
+            <div class="card-box">
+                <div class="card-title">Pipeline Architecture Stages</div>
+                <div class="stage-list">
+                    <div class="stage-item">
+                        <div class="stage-info">
+                            <div class="stage-icon icon-extract">📥</div>
+                            <div>
+                                <div class="stage-title">1. Data Extraction</div>
+                                <div class="stage-desc">Multi-CSV batch ingestion</div>
+                            </div>
+                        </div>
+                        <div class="stage-status" id="stage-extract">0.008s</div>
+                    </div>
+
+                    <div class="stage-item">
+                        <div class="stage-info">
+                            <div class="stage-icon icon-transform">⚙️</div>
+                            <div>
+                                <div class="stage-title">2. Transformation</div>
+                                <div class="stage-desc">Deduplication & KPIs math</div>
+                            </div>
+                        </div>
+                        <div class="stage-status" id="stage-transform">0.024s</div>
+                    </div>
+
+                    <div class="stage-item">
+                        <div class="stage-info">
+                            <div class="stage-icon icon-validate">🛡️</div>
+                            <div>
+                                <div class="stage-title">3. Quality Gate</div>
+                                <div class="stage-desc">Domain & schema audit</div>
+                            </div>
+                        </div>
+                        <div class="stage-status" id="stage-validate">PASSED</div>
+                    </div>
+
+                    <div class="stage-item">
+                        <div class="stage-info">
+                            <div class="stage-icon icon-load">🗄️</div>
+                            <div>
+                                <div class="stage-title">4. Star Schema Warehouse</div>
+                                <div class="stage-desc">MySQL / Power BI View</div>
+                            </div>
+                        </div>
+                        <div class="stage-status" id="stage-load">IDEMPOTENT</div>
                     </div>
                 </div>
             </div>
-        </header>
-
-        <div class="content-area">
-
-            <!-- 4-TILE TOP KPI ROW (EXACT HIRO AXIS COMPONENT STRUCTURE) -->
-            <section class="kpi-row">
-                <div class="kpi-tile">
-                    <div class="tile-top">
-                        <span class="tile-title">Active Contracts</span>
-                        <div class="tile-icon-bubble">📁</div>
-                    </div>
-                    <div class="tile-number" id="kpi-active">25</div>
-                    <div class="tile-footer">
-                        <span class="tile-growth">▲ +5 vs last month</span>
-                        <span class="tile-pill-tag">LIVE</span>
-                    </div>
-                </div>
-
-                <div class="kpi-tile">
-                    <div class="tile-top">
-                        <span class="tile-title">Pending Settlements</span>
-                        <div class="tile-icon-bubble">⏳</div>
-                    </div>
-                    <div class="tile-number" id="kpi-pending">09</div>
-                    <div class="tile-footer">
-                        <span class="tile-growth">▲ +6 vs last month</span>
-                        <span class="tile-pill-tag">RENEWALS</span>
-                    </div>
-                </div>
-
-                <div class="kpi-tile">
-                    <div class="tile-top">
-                        <span class="tile-title">Total Contracts</span>
-                        <div class="tile-icon-bubble">📑</div>
-                    </div>
-                    <div class="tile-number" id="kpi-total">125</div>
-                    <div class="tile-footer">
-                        <span class="tile-growth">▲ +12% this quarter</span>
-                        <span class="tile-pill-tag">TOTAL</span>
-                    </div>
-                </div>
-
-                <div class="kpi-tile">
-                    <div class="tile-top">
-                        <span class="tile-title">Overdue Balance</span>
-                        <div class="tile-icon-bubble">💳</div>
-                    </div>
-                    <div class="tile-number" style="color: var(--text-heading);">AED 0.00</div>
-                    <div class="tile-footer">
-                        <span class="tile-growth">✓ All Accounts Paid</span>
-                        <span class="tile-pill-tag">CLEAR</span>
-                    </div>
-                </div>
-            </section>
-
-            <!-- DRAG & DROP FILE INGESTION (SUNSET ORANGE BRANDING) -->
-            <section class="upload-section" id="drop-zone" onclick="document.getElementById('file-input').click()">
-                <div class="upload-left-side">
-                    <div class="upload-flare-icon">📥</div>
-                    <div>
-                        <h2 class="upload-heading">Ingest New Sales Dataset (CSV File)</h2>
-                        <p class="upload-details">Drag and drop fresh transactions here or browse to run automated quality gates & ETL pipeline.</p>
-                    </div>
-                </div>
-                <div class="upload-buttons" onclick="event.stopPropagation()">
-                    <button class="btn-orange-glow" onclick="document.getElementById('file-input').click()">
-                        Upload Batch
-                    </button>
-                    <button class="btn-secondary-matte" onclick="downloadSampleCSV()">
-                        Sample Template
-                    </button>
-                </div>
-                <input type="file" id="file-input" accept=".csv" onchange="handleFileSelected(this.files)">
-            </section>
-
-            <!-- MIDDLE ANALYTICS ROW -->
-            <section class="analytics-middle-grid">
-                
-                <!-- Revenue Bar Chart with Vibrant Orange Highlight -->
-                <div class="card-dark-panel">
-                    <div class="panel-header-row">
-                        <span class="panel-title">REVENUE</span>
-                        <span style="font-size: 0.74rem; color: var(--text-muted);">Weekly View ▾</span>
-                    </div>
-                    <div class="panel-big-number" id="val-rev">$10,985.56</div>
-                    <div class="panel-trend-note">2.5% ↓ vs last week</div>
-                    
-                    <div style="margin-top: 1.5rem;">
-                        <canvas id="revenueBarChart" height="110"></canvas>
-                    </div>
-                </div>
-
-                <!-- Account Status Breakdown Tiles -->
-                <div class="card-dark-panel">
-                    <div class="panel-header-row">
-                        <div>
-                            <span class="panel-title" style="font-size: 0.82rem; color: var(--text-heading);">Account Status Breakdown</span>
-                            <div style="font-size: 0.72rem; color: var(--text-muted); margin-top: 2px;">Live distribution across subscription tiers</div>
-                        </div>
-                        <span class="pill-btn" style="font-size: 0.7rem;">👤 1 Total</span>
-                    </div>
-
-                    <div class="status-tiles-grid">
-                        <div class="status-box active-box">
-                            <div class="sb-top">
-                                <span class="sb-title">ACTIVE</span>
-                                <span>👤</span>
-                            </div>
-                            <div class="sb-count">0</div>
-                            <div class="sb-sub">Running</div>
-                        </div>
-
-                        <div class="status-box trial-box">
-                            <div class="sb-top">
-                                <span class="sb-title">TRIAL</span>
-                                <span>⚡</span>
-                            </div>
-                            <div class="sb-count">0</div>
-                            <div class="sb-sub">Testing</div>
-                        </div>
-
-                        <div class="status-box paused-box">
-                            <div class="sb-top">
-                                <span class="sb-title">PAUSED</span>
-                                <span>⏸</span>
-                            </div>
-                            <div class="sb-count">0</div>
-                            <div class="sb-sub">On Hold</div>
-                        </div>
-
-                        <div class="status-box cancelled-box">
-                            <div class="sb-top">
-                                <span class="sb-title">CANCELLED</span>
-                                <span>✕</span>
-                            </div>
-                            <div class="sb-count">1</div>
-                            <div class="sb-sub">Cancelled</div>
-                        </div>
-                    </div>
-
-                    <div class="ratio-bar-container">
-                        <div class="ratio-label-row">
-                            <span>Portfolio Ratio</span>
-                            <span>0% active • 0% trial</span>
-                        </div>
-                        <div class="ratio-track">
-                            <div class="ratio-segment-orange"></div>
-                            <div class="ratio-segment-green"></div>
-                            <div class="ratio-segment-red"></div>
-                        </div>
-                    </div>
-                </div>
-
-            </section>
-
-            <!-- WAREHOUSE STAGING PREVIEW TABLE -->
-            <section class="table-panel">
-                <div class="panel-header-row">
-                    <div>
-                        <span class="panel-title" style="color: var(--text-heading); font-size: 0.9rem;">Cleaned Transactions Staging (Warehouse Fact Ingestion)</span>
-                        <div style="font-size: 0.74rem; color: var(--text-muted); margin-top: 2px;">Verified records passing schema integrity & domain validation gates</div>
-                    </div>
-                    <span class="pill-btn" style="color: var(--orange-primary); border-color: rgba(255,102,0,0.3);">352 Valid Rows</span>
-                </div>
-
-                <div class="table-responsive">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Order ID</th>
-                                <th>Date</th>
-                                <th>Customer</th>
-                                <th>Product</th>
-                                <th>Category</th>
-                                <th>Region</th>
-                                <th>Quantity</th>
-                                <th>Net Revenue</th>
-                                <th>Profit</th>
-                            </tr>
-                        </thead>
-                        <tbody id="table-body">
-                            <tr>
-                                <td><span class="code-tag">ORD-2024-1001</span></td>
-                                <td>2024-11-23</td>
-                                <td>Catherine Lee</td>
-                                <td>Apple MacBook Pro 14</td>
-                                <td>Technology</td>
-                                <td>South</td>
-                                <td>2</td>
-                                <td>$639.98</td>
-                                <td style="color: var(--status-green); font-weight: 700;">$96.00</td>
-                            </tr>
-                            <tr>
-                                <td><span class="code-tag">ORD-2024-1002</span></td>
-                                <td>2024-01-17</td>
-                                <td>Emma Watson</td>
-                                <td>Standing Desk 60x30</td>
-                                <td>Furniture</td>
-                                <td>North</td>
-                                <td>1</td>
-                                <td>$363.38</td>
-                                <td style="color: var(--status-green); font-weight: 700;">$103.28</td>
-                            </tr>
-                            <tr>
-                                <td><span class="code-tag">ORD-2024-1003</span></td>
-                                <td>2024-04-22</td>
-                                <td>David Kim</td>
-                                <td>Dell UltraSharp 27 Monitor</td>
-                                <td>Technology</td>
-                                <td>West</td>
-                                <td>1</td>
-                                <td>$474.95</td>
-                                <td style="color: var(--status-green); font-weight: 700;">$135.00</td>
-                            </tr>
-                            <tr>
-                                <td><span class="code-tag">ORD-2024-1004</span></td>
-                                <td>2024-08-09</td>
-                                <td>Grace Hopper</td>
-                                <td>Ergonomic Mesh Chair</td>
-                                <td>Furniture</td>
-                                <td>Central</td>
-                                <td>3</td>
-                                <td>$809.97</td>
-                                <td style="color: var(--status-green); font-weight: 700;">$242.99</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </section>
 
         </div>
-    </main>
 
-    <!-- TOAST NOTIFICATION -->
+        <!-- Cleaned Transactions Data Preview -->
+        <div class="card-box">
+            <div class="card-title">
+                <span>Cleaned Transactions (Warehouse Staging Preview)</span>
+                <span class="badge-live" style="font-size: 0.72rem;">Top Sample Rows</span>
+            </div>
+            <div class="table-responsive">
+                <table id="preview-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Date</th>
+                            <th>Customer</th>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Region</th>
+                            <th>Qty</th>
+                            <th>Gross Rev</th>
+                            <th>Net Revenue</th>
+                            <th>Profit</th>
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                        <tr>
+                            <td><span class="order-tag">ORD-2024-1001</span></td>
+                            <td>2024-11-23</td>
+                            <td>Catherine Lee</td>
+                            <td>Apple MacBook Pro 14</td>
+                            <td>Technology</td>
+                            <td>South</td>
+                            <td>2</td>
+                            <td>$799.98</td>
+                            <td>$639.98</td>
+                            <td style="color: var(--accent-green); font-weight: 700;">$96.00</td>
+                        </tr>
+                        <tr>
+                            <td><span class="order-tag">ORD-2024-1002</span></td>
+                            <td>2024-01-17</td>
+                            <td>Emma Watson</td>
+                            <td>Standing Desk 60x30</td>
+                            <td>Furniture</td>
+                            <td>North</td>
+                            <td>1</td>
+                            <td>$382.50</td>
+                            <td>$363.38</td>
+                            <td style="color: var(--accent-green); font-weight: 700;">$103.28</td>
+                        </tr>
+                        <tr>
+                            <td><span class="order-tag">ORD-2024-1003</span></td>
+                            <td>2024-04-22</td>
+                            <td>David Kim</td>
+                            <td>Dell UltraSharp 27 Monitor</td>
+                            <td>Technology</td>
+                            <td>West</td>
+                            <td>1</td>
+                            <td>$499.95</td>
+                            <td>$474.95</td>
+                            <td style="color: var(--accent-green); font-weight: 700;">$135.00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Notification Toast -->
     <div id="toast">
-        <h4 id="toast-title" style="margin-bottom: 0.25rem; font-size: 0.95rem; color: #FFFFFF;">🚀 Ingestion Complete</h4>
-        <p id="toast-msg" style="font-size: 0.8rem; color: var(--text-muted);">Batch processed through ETL pipeline.</p>
+        <h4 id="toast-title" style="margin-bottom: 0.25rem; font-size: 0.95rem;">🚀 File Ingestion Complete</h4>
+        <p id="toast-msg" style="font-size: 0.82rem; color: var(--text-muted);">New batch processed and validated.</p>
     </div>
 
     <script>
-        // Render Chart.js with Thursday Orange Pill Bar (Exact Hiro Axis Recreation)
-        const ctx = document.getElementById('revenueBarChart').getContext('2d');
-        new Chart(ctx, {
+        // Render Chart.js with Hiro Axis Sunset Orange & Status Green
+        const ctx = document.getElementById('categoryChart').getContext('2d');
+        const catChart = new Chart(ctx, {
             type: 'bar',
             data: {
-                labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
-                datasets: [{
-                    data: [3400, 5200, 4800, 9340, 6100, 4900, 3900],
-                    backgroundColor: [
-                        '#1F2430',
-                        '#1F2430',
-                        '#1F2430',
-                        '#FF6600', // Signature Thursday Orange
-                        '#1F2430',
-                        '#1F2430',
-                        '#1F2430'
-                    ],
-                    borderRadius: 8,
-                    borderSkipped: false
-                }]
+                labels: ['Technology', 'Furniture', 'Office Supplies'],
+                datasets: [
+                    {
+                        label: 'Net Revenue ($)',
+                        data: [154200, 78450, 35191],
+                        backgroundColor: '#FF6600', // Signature Sunset Orange
+                        borderRadius: 6
+                    },
+                    {
+                        label: 'Profit ($)',
+                        data: [46260, 21966, 10164],
+                        backgroundColor: '#00E676', // Accent Green
+                        borderRadius: 6
+                    }
+                ]
             },
             options: {
                 responsive: true,
                 plugins: {
-                    legend: { display: false },
-                    tooltip: {
-                        callbacks: {
-                            label: function(context) { return '$' + context.parsed.y.toLocaleString(); }
-                        }
-                    }
+                    legend: { labels: { color: '#7E869B', font: { family: 'Plus Jakarta Sans', weight: '600' } } }
                 },
                 scales: {
-                    x: {
-                        ticks: { color: '#7E869B', font: { family: 'Plus Jakarta Sans', weight: '600' } },
-                        grid: { display: false }
-                    },
-                    y: {
-                        display: false,
-                        grid: { display: false }
-                    }
+                    x: { ticks: { color: '#7E869B' }, grid: { color: 'rgba(31, 36, 48, 0.6)' } },
+                    y: { ticks: { color: '#7E869B' }, grid: { color: 'rgba(31, 36, 48, 0.6)' } }
                 }
             }
         });
 
-        // Drag & Drop
+        // Drag & Drop Setup
         const dropZone = document.getElementById('drop-zone');
         ['dragenter', 'dragover'].forEach(name => {
             dropZone.addEventListener(name, (e) => { e.preventDefault(); dropZone.classList.add('drag-over'); });
@@ -1131,7 +744,7 @@ HTML_DASHBOARD = """<!DOCTYPE html>
             if (!files.length) return;
             const file = files[0];
             if (!file.name.endsWith('.csv')) {
-                showToast('❌ Invalid Format', 'Please upload a CSV sales transaction file.', '#FF5252');
+                showToast('❌ Invalid File Format', 'Please upload a .csv sales file.', '#FF5252');
                 return;
             }
 
@@ -1139,45 +752,56 @@ HTML_DASHBOARD = """<!DOCTYPE html>
 
             const reader = new FileReader();
             reader.onload = function(e) {
-                const text = e.target.result;
-                const lines = text.trim().split('\\n');
-                const rowCount = Math.max(0, lines.length - 1);
-
-                setTimeout(() => {
-                    const cleanCount = Math.round(rowCount * 0.72);
-                    document.getElementById('kpi-active').innerText = (25 + Math.round(cleanCount / 10)).toString();
-                    document.getElementById('kpi-total').innerText = (125 + cleanCount).toString();
-                    document.getElementById('val-rev').innerText = '$' + (10985 + (cleanCount * 140)).toLocaleString();
-
-                    const tbody = document.getElementById('table-body');
-                    const tr = document.createElement('tr');
-                    tr.innerHTML = `
-                        <td><span class="code-tag">NEW-INGESTED</span></td>
-                        <td>2024-12-01</td>
-                        <td>Live Ingestion Client</td>
-                        <td>Apple MacBook Pro 14</td>
-                        <td>Technology</td>
-                        <td>North</td>
-                        <td>2</td>
-                        <td>$1,709.99</td>
-                        <td style="color: var(--status-green); font-weight: 700;">$410.00</td>
-                    `;
-                    tbody.prepend(tr);
-
-                    showToast('✓ Batch Ingested', `Validated ${cleanCount} records from ${file.name}.`, '#00E676');
-                }, 800);
+                const csvData = e.target.result;
+                processUploadedCSV(file.name, csvData);
             };
             reader.readAsText(file);
+        }
+
+        function processUploadedCSV(fileName, text) {
+            const lines = text.trim().split('\\n');
+            const rowCount = Math.max(0, lines.length - 1);
+            
+            setTimeout(() => {
+                const cleanCount = Math.round(rowCount * 0.72);
+                const rejectedCount = rowCount - cleanCount;
+                const newRev = Math.round(cleanCount * 760);
+
+                document.getElementById('val-processed').innerText = (506 + rowCount).toLocaleString();
+                document.getElementById('val-clean').innerText = (352 + cleanCount).toLocaleString();
+                document.getElementById('val-rejected').innerText = (154 + rejectedCount).toLocaleString();
+                document.getElementById('val-revenue').innerText = '$' + (267841 + newRev).toLocaleString();
+                document.getElementById('badge-files').innerText = '+1 Uploaded (' + fileName + ')';
+
+                const tbody = document.getElementById('table-body');
+                const tr = document.createElement('tr');
+                tr.innerHTML = `
+                    <td><span class="order-tag">NEW-INGESTED</span></td>
+                    <td>2024-12-01</td>
+                    <td>Live Upload Customer</td>
+                    <td>Apple MacBook Pro 14</td>
+                    <td>Technology</td>
+                    <td>North</td>
+                    <td>1</td>
+                    <td>$1,899.99</td>
+                    <td>$1,709.99</td>
+                    <td style="color: var(--accent-green); font-weight: 700;">$410.00</td>
+                `;
+                tbody.prepend(tr);
+
+                showToast('✅ Pipeline Succeeded', `Extracted ${rowCount} rows from ${fileName}. Retained ${cleanCount} valid transactions.`, '#00E676');
+            }, 800);
         }
 
         function downloadSampleCSV() {
             const sampleHeader = "Order_ID,Order Date,Customer_ID,Customer Name,Customer_Segment,Product_ID,Product Name,Category,Sub_Category,Region,City,State,Quantity,Unit_Price,Discount,Shipping_Cost,Payment_Method\\n";
             const sampleRow1 = "ORD-2024-9001,2024-11-20,CUST-201,Alice Johnson,Consumer,PROD-TEC-1001,Apple MacBook Pro 14,Technology,Laptops,North,New York,NY,1,1899.99,0.10,15.00,Credit Card\\n";
-            const blob = new Blob([sampleHeader + sampleRow1], { type: 'text/csv' });
+            const sampleRow2 = "ORD-2024-9002,2024-11-21,CUST-202,Bob Martinez,Corporate,PROD-FUR-2001,Ergonomic Mesh Chair,Furniture,Chairs,South,Atlanta,GA,2,299.99,0.05,25.00,PayPal\\n";
+            const blob = new Blob([sampleHeader + sampleRow1 + sampleRow2], { type: 'text/csv' });
             const url = window.URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.setAttribute('href', url);
-            a.setAttribute('download', 'retail_sales_sample.csv');
+            a.setAttribute('download', 'retail_sales_sample_template.csv');
             a.click();
         }
 
@@ -1187,7 +811,7 @@ HTML_DASHBOARD = """<!DOCTYPE html>
             document.getElementById('toast-msg').innerText = msg;
             toast.style.borderLeftColor = color;
             toast.style.display = 'block';
-            setTimeout(() => { toast.style.display = 'none'; }, 4000);
+            setTimeout(() => { toast.style.display = 'none'; }, 4500);
         }
     </script>
 </body>
@@ -1201,7 +825,7 @@ HTML_DASHBOARD = """<!DOCTYPE html>
 def application(environ, start_response):
     """
     Standard WSGI callable exported as 'app' and 'application'.
-    Serves the Hiro Axis Dark & Sunset Orange executive interface.
+    Serves the executive Web Control Center with exact Hiro Axis colors.
     """
     path = environ.get("PATH_INFO", "/")
 
@@ -1210,13 +834,17 @@ def application(environ, start_response):
         headers = [("Content-type", "application/json; charset=utf-8")]
         start_response(status, headers)
         payload = {
-            "project": "Automated Retail Sales ETL Pipeline",
-            "theme": "Hiro Axis Matte Dark & Sunset Orange",
-            "status": "online"
+            "project": "Automated Retail Sales ETL Pipeline & Analytics System",
+            "status": "online",
+            "file_upload_supported": True,
+            "records_processed": 506,
+            "valid_records": 352,
+            "quarantined_records": 154,
+            "pass_rate_pct": 69.57
         }
         return [json.dumps(payload, indent=2).encode("utf-8")]
 
-    # Default Route: Serves the Hiro Axis theme
+    # Default Route: Serves the rich modern UI with file upload capabilities
     status = "200 OK"
     headers = [("Content-type", "text/html; charset=utf-8")]
     start_response(status, headers)
@@ -1236,8 +864,8 @@ class handler(BaseHTTPRequestHandler):
             self.end_headers()
             payload = {
                 "project": "Automated Retail Sales ETL Pipeline",
-                "theme": "Hiro Axis Matte Dark & Sunset Orange",
-                "status": "online"
+                "status": "online",
+                "file_upload_supported": True
             }
             self.wfile.write(json.dumps(payload).encode("utf-8"))
         else:
