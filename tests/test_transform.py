@@ -56,3 +56,23 @@ def test_revenue_and_profit_calculations():
     assert row["net_revenue"] == 450.00
     assert row["total_amount"] == 470.00
     assert row["profit"] > 0
+
+
+def test_mixed_date_formats_in_one_file():
+    """Every supported format is kept, read correctly, and only bad dates are rejected."""
+    dates = ["2024-11-23", "07/10/2024", "05-02-2024", "15-12-2024", "INVALID_DATE"]
+    count = len(dates)
+    raw_df = pd.DataFrame({
+        "order_id": [f"ORD-{i}" for i in range(count)],
+        "product_id": ["P1"] * count,
+        "customer_id": ["C1"] * count,
+        "order_date": dates,
+        "quantity": [1] * count,
+        "unit_price": [10.0] * count,
+        "discount": [0.0] * count,
+        "shipping_cost": [0.0] * count
+    })
+    clean_df, rejected_df = DataTransformer().transform(raw_df)
+
+    assert clean_df["order_date"].tolist() == ["2024-11-23", "2024-07-10", "2024-02-05", "2024-12-15"]
+    assert rejected_df["order_date"].tolist() == ["INVALID_DATE"]

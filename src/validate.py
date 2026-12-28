@@ -17,6 +17,7 @@ import pandas as pd
 
 from config.config import REPORTS_DIR, REQUIRED_COLUMNS
 from src.logger import setup_logger
+from src.transform import parse_order_dates
 
 logger = setup_logger("retail_etl.validate")
 
@@ -80,7 +81,7 @@ class DataValidator:
 
         # Date format validity
         if "order_date" in df.columns:
-            parsed_dates = pd.to_datetime(df["order_date"], errors="coerce")
+            parsed_dates = parse_order_dates(df["order_date"])
             invalid_dates = int(parsed_dates.isna().sum())
             issues["invalid_date_format_count"] = invalid_dates
 

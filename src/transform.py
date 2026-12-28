@@ -25,6 +25,19 @@ from src.logger import setup_logger
 
 logger = setup_logger("retail_etl.transform")
 
+# Date formats used in the source files. Each value is matched exactly, so
+# 07/10/2024 is read as 10 July and 05-02-2024 is read as 5 February.
+DATE_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%d-%m-%Y")
+
+
+def parse_order_dates(values: pd.Series) -> pd.Series:
+    """Parses dates in any of DATE_FORMATS. Values that match none become NaT."""
+    text = values.astype("string").str.strip()
+    parsed = pd.Series(pd.NaT, index=values.index, dtype="datetime64[ns]")
+    for date_format in DATE_FORMATS:
+        parsed = parsed.fillna(pd.to_datetime(text, format=date_format, errors="coerce"))
+    return parsed
+
 
 class DataTransformer:
     """Transforms raw retail sales data into clean, analytics-ready datasets."""
@@ -74,8 +87,8 @@ class DataTransformer:
         logger.info(f"Detected {duplicate_count} duplicate records across natural business keys.")
 
         # 2. Date Formatting and Validation
-        # Attempts to parse mixed formats (e.g., YYYY-MM-DD, MM/DD/YYYY, DD-MM-YYYY)
-        df["order_date_parsed"] = pd.to_datetime(df["order_date"], errors="coerce")
+        # Parses each supported format: YYYY-MM-DD, MM/DD/YYYY and DD-MM-YYYY
+        df["order_date_parsed"] = parse_order_dates(df["order_date"])
         df["invalid_date"] = df["order_date_parsed"].isna()
 
         # 3. Numeric conversions & validation
